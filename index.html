@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>까다로운 부모 테스트 40</title>
+<meta name="description" content="나이 든 부모와 왜 사사건건 부딪힐까요? 40문항 체크와 4가지 유형 설명·대처법 (잔잔한 클래식 음악 포함)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="까다로운 부모 테스트 40">
+<meta property="og:title" content="까다로운 부모 테스트 40">
+<meta property="og:description" content="나이 든 부모와 왜 사사건건 부딪힐까요? 40문항 체크와 4가지 유형 설명·대처법 (잔잔한 클래식 음악 포함)">
+<meta property="og:url" content="https://ansyri3.github.io/parent-test-40/">
+<meta property="og:image" content="https://ansyri3.github.io/parent-test-40/cover.png">
+<meta property="og:image:secure_url" content="https://ansyri3.github.io/parent-test-40/cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="햇살 드는 창가에서 따뜻한 차를 나누는 모녀 수채화 일러스트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="까다로운 부모 테스트 40">
+<meta name="twitter:description" content="나이 든 부모와 왜 사사건건 부딪힐까요? 40문항 체크와 4가지 유형 설명·대처법 (잔잔한 클래식 음악 포함)">
+<meta name="twitter:image" content="https://ansyri3.github.io/parent-test-40/cover.png">
+<link rel="canonical" href="https://ansyri3.github.io/parent-test-40/">
+<style>
+  :root {
+    --ground: #F6F7F9;
+    --card: #FFFFFF;
+    --fill: #F3F4F6;
+    --text: #111214;
+    --quiet: #5F656E;
+    --faint: #8F959E;
+    --key: #111214;
+    --on-key: #FFFFFF;
+    --t1: #2563EB; /* 말투·대화형 */
+    --t2: #7C3AED; /* 통제·간섭형 */
+    --t3: #D97706; /* 고집·피해의식형 */
+    --t4: #059669; /* 기대·의존형 */
+    --danger: #DC2626;
+    --amber: #D97706;
+    --green: #059669;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101114;
+      --card: #1B1D22;
+      --fill: rgb(255 255 255 / .08);
+      --text: #F4F5F7;
+      --quiet: #B6BAC4;
+      --faint: #7E8490;
+      --key: #F4F5F7;
+      --on-key: #111214;
+      --t1: #60A5FA;
+      --t2: #A78BFA;
+      --t3: #FBBF24;
+      --t4: #34D399;
+      --danger: #F87171;
+      --amber: #FBBF24;
+      --green: #34D399;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 16px 24px;
+  }
+  header {
+    padding: 4px 0 14px;
+  }
+  .hero-cover {
+    background: var(--card);
+    border-radius: 22px;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .hero-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  .hero-body {
+    padding: 16px 18px 18px;
+  }
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+  }
+  .music-btn {
+    appearance: none;
+    border: none;
+    background: var(--fill);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: transform 120ms ease-out, background 150ms ease-out;
+  }
+  .music-btn.playing {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .music-btn:active { transform: scale(.97); }
+  .music-hint {
+    font-size: 12.5px;
+    color: var(--quiet);
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 25px;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    font-weight: 800;
+    text-wrap: balance;
+  }
+  .subtitle {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--quiet);
+  }
+  /* Tabs */
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    background: var(--fill);
+    padding: 4px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+  }
+  .tab-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 44px;
+    border-radius: 11px;
+    cursor: pointer;
+    transition: transform 120ms ease-out, opacity 120ms ease-out;
+  }
+  .tab-btn.active {
+    background: var(--card);
+    color: var(--text);
+  }
+  .tab-btn:active { transform: scale(.97); }
+
+  /* Card */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 18px 16px;
+    margin-bottom: 14px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .type-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .count-pill {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--quiet);
+    background: var(--fill);
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .type-sub {
+    margin: 0 0 12px;
+    font-size: 13px;
+    color: var(--quiet);
+    line-height: 1.45;
+  }
+
+  /* Filter chips */
+  .chips {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    scrollbar-width: none;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    appearance: none;
+    border: none;
+    background: var(--card);
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 14px;
+    min-height: 40px;
+    border-radius: 999px;
+    white-space: nowrap;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: transform 120ms ease-out;
+  }
+  .chip.active {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .chip:active { transform: scale(.97); }
+
+  /* Checklist items */
+  .q-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 6px;
+    min-height: 48px;
+    border-radius: 12px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 120ms ease-out, background 120ms ease-out;
+  }
+  .q-item:active { transform: scale(.99); background: var(--fill); }
+  .q-box {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    margin-top: 1px;
+    border-radius: 7px;
+    border: 1.75px solid var(--quiet);
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    transition: background 140ms ease-out, border-color 140ms ease-out;
+  }
+  .q-box:checked {
+    background: var(--key);
+    border-color: var(--key);
+  }
+  .q-box:checked::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 3px;
+    width: 6px;
+    height: 11px;
+    border: solid var(--on-key);
+    border-width: 0 2.4px 2.4px 0;
+    transform: rotate(45deg);
+  }
+  .q-text {
+    font-size: 15px;
+    line-height: 1.48;
+    color: var(--text);
+  }
+  .q-num {
+    color: var(--quiet);
+    font-weight: 600;
+    margin-right: 4px;
+  }
+  .q-item.checked .q-text {
+    font-weight: 500;
+  }
+
+  /* Summary / Results */
+  .hero-score {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .big-num {
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .big-unit {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--quiet);
+    margin-left: 4px;
+  }
+  .level-badge {
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--fill);
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .level-desc {
+    margin: 6px 0 0;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--text);
+  }
+  .bar-row {
+    margin-top: 14px;
+  }
+  .bar-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .bar-track {
+    width: 100%;
+    height: 12px;
+    border-radius: 999px;
+    background: var(--fill);
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 240ms ease-out;
+  }
+
+  /* Action blocks inside result & guide */
+  .info-block {
+    background: var(--fill);
+    border-radius: 14px;
+    padding: 14px;
+    margin-top: 12px;
+  }
+  .info-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--quiet);
+    margin: 0 0 6px;
+  }
+  .info-body {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: var(--text);
+  }
+  .tip-list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14.5px;
+    line-height: 1.62;
+  }
+  .tip-list li { margin-bottom: 6px; }
+  .tip-list li:last-child { margin-bottom: 0; }
+  .quote {
+    margin: 8px 0 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    font-weight: 600;
+  }
+
+  /* Buttons */
+  .btn-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .btn {
+    appearance: none;
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    min-height: 48px;
+    border-radius: 14px;
+    padding: 0 16px;
+    cursor: pointer;
+    flex: 1;
+    transition: transform 120ms ease-out, opacity 120ms ease-out;
+  }
+  .btn:active { transform: scale(.97); }
+  .btn-primary {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .btn-secondary {
+    background: var(--fill);
+    color: var(--text);
+  }
+  .btn-danger {
+    background: var(--danger);
+    color: #FFFFFF;
+  }
+
+  /* Sticky bottom bar */
+  .sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--card);
+    box-shadow: 0 -4px 20px rgb(0 0 0 / .08);
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    z-index: 20;
+  }
+  .sticky-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-score {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .sticky-sub {
+    font-size: 12.5px;
+    color: var(--quiet);
+    font-weight: 500;
+  }
+  .sticky-cta {
+    appearance: none;
+    border: none;
+    background: var(--key);
+    color: var(--on-key);
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .sticky-cta:active { transform: scale(.97); }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(86px + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    background: var(--text);
+    color: var(--card);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 180ms ease-out;
+    z-index: 30;
+    white-space: nowrap;
+  }
+  .toast.show { opacity: 1; }
+
+  .note {
+    font-size: 12.5px;
+    color: var(--quiet);
+    line-height: 1.5;
+    margin: 12px 4px 0;
+    text-align: center;
+  }
+  .hidden { display: none !important; }
+  @media (min-width: 680px) {
+    .type-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .type-grid .card { margin-bottom: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="hero-cover">
+      <img src="cover.png" alt="햇살 드는 창가에서 따뜻한 차를 나누는 모녀 수채화 일러스트">
+      <div class="hero-body">
+        <h1>까다로운 부모 테스트 40</h1>
+        <p class="subtitle">나이 든 부모와 왜 사사건건 부딪힐까요? 해당 항목을 누르면 4가지 유형과 대처법이 바로 계산돼요.</p>
+        <div class="hero-actions">
+          <button type="button" class="music-btn" id="btn-music" aria-pressed="false">♪ 클래식 음악 켜기</button>
+          <span class="music-hint" id="music-status">잔잔한 피아노 · 첼로 (1분 30초 반복)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <audio id="bgm" src="bgm.mp3" loop preload="none"></audio>
+
+  <nav class="tabs" aria-label="메뉴">
+    <button type="button" class="tab-btn active" data-tab="test">테스트 (40)</button>
+    <button type="button" class="tab-btn" data-tab="result">내 결과</button>
+    <button type="button" class="tab-btn" data-tab="types">유형 설명</button>
+  </nav>
+
+  <!-- TAB 1: TEST -->
+  <section id="panel-test">
+    <div class="chips" id="filter-chips"></div>
+    <div id="questions-wrap"></div>
+    <div class="card">
+      <div class="btn-row" style="margin-top:0">
+        <button type="button" class="btn btn-secondary" id="btn-reset-top">체크 초기화</button>
+        <button type="button" class="btn btn-primary" id="btn-go-result">내 결과 보기</button>
+      </div>
+      <div id="reset-confirm-top" class="info-block hidden">
+        <p class="info-body">지금까지 체크한 40문항을 모두 지울까요?</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-secondary" id="btn-reset-cancel-top">취소</button>
+          <button type="button" class="btn btn-danger" id="btn-reset-ok-top">지우기</button>
+        </div>
+      </div>
+    </div>
+    <p class="note">※ 의학적·심리적 진단이 아닌, 부모와의 관계를 돌아보기 위한 자기점검표입니다. 체크한 내용은 자동 저장돼요.</p>
+  </section>
+
+  <!-- TAB 2: RESULT -->
+  <section id="panel-result" class="hidden"></section>
+
+  <!-- TAB 3: TYPES -->
+  <section id="panel-types" class="hidden"></section>
+</div>
+
+<div class="sticky-bar" id="sticky-bar">
+  <div class="sticky-inner">
+    <div>
+      <div class="sticky-score" id="sticky-score">0 / 40점</div>
+      <div class="sticky-sub" id="sticky-sub">가장 높은 유형이 자동 계산돼요</div>
+    </div>
+    <button type="button" class="sticky-cta" id="sticky-cta">결과 보기</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const TYPES = [
+  {
+    id: "talk",
+    num: 1,
+    name: "말투 · 대화형",
+    short: "말투형",
+    color: "var(--t1)",
+    tagline: "지적·훈계·비교로 대화가 금방 지치는 유형",
+    summary: "말을 주고받을 때마다 평가받거나 혼나는 기분이 들어 대화가 짧아지고 피하게 되는 유형입니다.",
+    why: "나이가 들수록 기억력과 여유가 줄어들며 '내 말이 맞다'는 확신이나 불안이 잔소리·훈계로 튀어나오는 경우가 많습니다. 내용은 별일 아닌데 말투 때문에 서로 상처가 쌓입니다.",
+    tips: [
+      "지적이 시작될 때 길게 해명하지 말고 \"네, 알아두겠어요\"로 짧게 닫기",
+      "같은 말이 반복될 땐 반박 대신 화제를 지금 눈앞의 일(식사·날씨·TV)로 전환하기",
+      "상처 준 표현은 화가 가라앉은 뒤 \"그렇게 말씀하시면 속상해요\" 한 문장만 전하기"
+    ],
+    script: "\"지금 그 얘기는 지난번에 들어서 알고 있어요. 오늘은 밥 뭐 드실지부터 얘기해요.\"",
+    questions: [
+      "같은 이야기나 잔소리를 몇 번이고 반복한다.",
+      "내 말을 끝까지 듣기 전에 끊고 결론부터 말한다.",
+      "조언을 빙자해 지적·훈계하는 말투가 잦다.",
+      "잘한 일은 당연하게 여기고, 작은 실수만 크게 말한다.",
+      "\"내가 너 키우느라...\"처럼 옛날 고생을 자주 꺼낸다.",
+      "말끝마다 한숨을 쉬거나 표정으로 불편함을 드러낸다.",
+      "칭찬 대신 다른 집 자식과 비교한다.",
+      "내가 설명하면 \"말대꾸한다\"며 언성을 높인다.",
+      "농담이라고 하면서 은근히 상처 주는 말을 한다.",
+      "불만이 있어도 바로 말하지 않고 빙 돌려 비꼰다."
+    ]
+  },
+  {
+    id: "control",
+    num: 2,
+    name: "통제 · 간섭형",
+    short: "통제형",
+    color: "var(--t2)",
+    tagline: "내 식대로 결정하려 들고 경계를 넘는 유형",
+    summary: "자녀가 성인이 되어도 '내가 아직 이끌어야 한다'는 마음으로 생활·돈·일정·사생활까지 관여하려는 유형입니다.",
+    why: "세상에서 역할과 영향력이 줄어든다는 불안 때문에, 가장 가까운 자녀의 삶을 조정하면서 자신의 쓸모와 안심을 확인하려 할 수 있습니다.",
+    tips: [
+      "생활 정보(계좌·일정·부부 다툼·상세한 돈 얘기)는 미리 다 공유하지 않기",
+      "부탁이나 방문은 '지금 당장' 대신 가능한 시간 두 개를 정해 제안하기",
+      "\"다 너 잘되라고\"가 나와도 죄책감 없이 \"신경 써 주셔서 감사하지만 이건 제가 정할게요\" 지키기"
+    ],
+    script: "\"걱정해 주시는 마음은 알아요. 다만 이 일은 제 방식으로 결정하고 책임질게요.\"",
+    questions: [
+      "옷차림·집안일·돈 쓰임새 등 사소한 생활까지 간섭한다.",
+      "내 선택보다 \"부모 말대로\" 하기를 기대한다.",
+      "내가 거절하면 \"버릇없다·이기적이다\"라고 몰아세운다.",
+      "사전 연락 없이 불쑥 찾아오거나 일정을 바꾼다.",
+      "부부관계·육아·직장 일까지 대신 결정하려 든다.",
+      "내가 정해 둔 규칙이나 방식을 무시하고 자기 식대로 한다.",
+      "남 앞에서 내 흉을 보거나 내 결정을 깎아내린다.",
+      "작은 부탁도 지금 당장 들어주지 않으면 화를 낸다.",
+      "\"다 너 잘되라고 하는 말\"로 선 넘는 간섭을 합리화한다.",
+      "자녀의 사생활(통화, 택배, 계좌 등)을 궁금해하며 캐묻는다."
+    ]
+  },
+  {
+    id: "rigid",
+    num: 3,
+    name: "고집 · 피해의식형",
+    short: "고집형",
+    color: "var(--t3)",
+    tagline: "변화를 막고 쉽게 오해·화내며 닫히는 유형",
+    summary: "다른 의견이나 작은 거절도 '나를 무시한다'로 받아들여 설득하려 들수록 감정의 골만 깊어지는 유형입니다.",
+    why: "체력·건강·변화에 대한 두려움이 커지면, 새로운 시도를 '위험'으로 느껴 고집으로 방어하고, 서운함이 쌓이면 탓하거나 대화를 닫아 버립니다.",
+    tips: [
+      "옳고 그름을 끝까지 따져 이기려 하지 않기 — 사실 논쟁은 거의 싸움으로 끝남",
+      "병원·기기·새 방식은 한 번에 강요하지 말고 작은 선택지 1개만 천천히 권하기",
+      "화가 크게 올라올 땐 자리를 잠시 떠나 서로 식을 시간(10~20분) 만들기"
+    ],
+    script: "\"무시하려는 게 아니라 건강 걱정돼서 그랬어요. 마음이 편해지시면 다시 얘기해요.\"",
+    questions: [
+      "틀렸다는 게 분명해도 먼저 사과하지 않는다.",
+      "병원·약·건강관리를 권해도 무조건 괜찮다며 버틴다.",
+      "새로운 기기·방식·생각을 배우기보다 \"옛날이 낫다\"고 막는다.",
+      "조금만 다른 의견을 내도 자신을 무시한다고 받아들인다.",
+      "몸이 아플 때 솔직히 말하지 않다가 나중에 서운해한다.",
+      "남의 호의도 의심하거나 부정적으로 먼저 해석한다.",
+      "문제가 생기면 내 탓이나 남 탓으로 돌린다.",
+      "기분이 좋을 때와 나쁠 때의 감정 기복이 크다.",
+      "내가 바빠서 연락을 못 하면 \"날 버렸다\"며 극단적으로 말한다.",
+      "자기 기준에 안 맞으면 화를 내며 대화를 닫아 버린다."
+    ]
+  },
+  {
+    id: "depend",
+    num: 4,
+    name: "기대 · 의존형",
+    short: "의존형",
+    color: "var(--t4)",
+    tagline: "정서적 보상과 죄책감으로 자녀를 지치게 하는 유형",
+    summary: "전화·방문 횟수로 사랑을 재고, 자녀의 힘듦보다 자신의 서운함을 앞세워 죄책감과 번아웃을 만들기 쉬운 유형입니다.",
+    why: "사회적 관계망이 좁아지고 외로움이 커지면, 자녀 한 사람에게 모든 관심과 정서적 위로를 기대하게 되어 작은 공백도 크게 느낍니다.",
+    tips: [
+      "연락·방문을 '느낌' 대신 예측 가능한 루틴(예: 수·일 저녁 10분 통화)으로 고정하기",
+      "부모가 스스로 할 수 있는 일은 대신 다 해 주지 말고 천천히 하도록 맡기기",
+      "\"나도 쉬어야 오래 잘 챙겨 드릴 수 있다\"는 원칙을 갖고 나만의 휴식·취미 지키기"
+    ],
+    script: "\"저도 이번 주는 일이 많아 힘들어요. 일요일 오후에 전화 드리고 천천히 안부 여쭐게요.\"",
+    questions: [
+      "자식에게 정서적·시간적 보상을 지나치게 기대한다.",
+      "전화나 방문 빈도를 애정의 크기로만 판단한다.",
+      "다른 형제·자식과 나를 저울질하며 서운함을 표한다.",
+      "스스로 할 수 있는 일도 자꾸 나에게 맡기려 한다.",
+      "내가 힘듦을 털어놓아도 \"네가 더 편한 거다\"며 덮어 버린다.",
+      "내가 쉴 때나 내 약속에 죄책감을 갖게 만든다.",
+      "고맙다는 말보다 \"아직 부족하다\"는 말이 먼저 나온다.",
+      "지나간 서운함을 몇 년이 지나도 계속 꺼낸다.",
+      "작은 갈등도 \"연 끊자·다 필요 없다\"는 식으로 키운다.",
+      "함께 있어도 마음이 편하기보다 늘 긴장되고 눈치를 보게 된다."
+    ]
+  }
+];
+
+function keyFor(globalIdx) { return "pt40_q" + globalIdx; }
+function isChecked(globalIdx) {
+  try { return localStorage.getItem(keyFor(globalIdx)) === "1"; } catch (e) { return false; }
+}
+function setChecked(globalIdx, val) {
+  try {
+    if (val) localStorage.setItem(keyFor(globalIdx), "1");
+    else localStorage.removeItem(keyFor(globalIdx));
+  } catch (e) {}
+}
+function getScores() {
+  let total = 0;
+  const byType = TYPES.map((t, ti) => {
+    let s = 0;
+    t.questions.forEach((_, qi) => {
+      const idx = ti * 10 + qi + 1;
+      if (isChecked(idx)) s++;
+    });
+    total += s;
+    return s;
+  });
+  return { total, byType };
+}
+function getLevel(total) {
+  if (total <= 9) return {
+    label: "안정 구간 (0~9점)",
+    color: "var(--green)",
+    desc: "대체로 건강한 거리감이 유지되는 편이에요. 사소한 마찰은 차분하고 솔직한 대화로 충분히 풀 수 있어요."
+  };
+  if (total <= 19) return {
+    label: "마찰 주의 (10~19점)",
+    color: "var(--t1)",
+    desc: "세대·성향 차이로 자주 부딪히는 구간이에요. 가장 많이 걸리는 항목 2~3개만 골라 작은 선을 먼저 그어 보세요."
+  };
+  if (total <= 29) return {
+    label: "감정 소모 큼 (20~29점)",
+    color: "var(--amber)",
+    desc: "감정 에너지가 꽤 많이 빠지는 상태예요. 무조건 맞춰 주기보다 연락·방문 빈도와 대화 주제를 의식적으로 조절하는 게 좋아요."
+  };
+  return {
+    label: "거리 두기 필요 (30~40점)",
+    color: "var(--danger)",
+    desc: "혼자 다 감당하기엔 매우 지치기 쉬운 관계예요. 가족과 역할을 나누거나 전문 상담의 도움을 받아 건강한 거리 두기를 연습해 보세요."
+  };
+}
+
+let activeFilter = sessionStorage.getItem("pt40_filter") || "all";
+let activeTab = sessionStorage.getItem("pt40_tab") || "test";
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 1900);
+}
+
+function renderFilterChips() {
+  const wrap = document.getElementById("filter-chips");
+  const { byType } = getScores();
+  let html = `<button type="button" class="chip ${activeFilter === "all" ? "active" : ""}" data-filter="all">전체 40</button>`;
+  TYPES.forEach((t, ti) => {
+    html += `<button type="button" class="chip ${activeFilter === t.id ? "active" : ""}" data-filter="${t.id}">${t.short} ${byType[ti]}/10</button>`;
+  });
+  wrap.innerHTML = html;
+  wrap.querySelectorAll(".chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeFilter = btn.dataset.filter;
+      sessionStorage.setItem("pt40_filter", activeFilter);
+      renderFilterChips();
+      renderQuestions();
+    });
+  });
+}
+
+function renderQuestions() {
+  const wrap = document.getElementById("questions-wrap");
+  const { byType } = getScores();
+  let html = "";
+  TYPES.forEach((t, ti) => {
+    if (activeFilter !== "all" && activeFilter !== t.id) return;
+    html += `<div class="card">
+      <div class="card-head">
+        <h2 class="type-title"><span class="dot" style="background:${t.color}"></span>${t.num}. ${t.name}</h2>
+        <span class="count-pill" id="pill-${t.id}">${byType[ti]} / 10</span>
+      </div>
+      <p class="type-sub">${t.tagline}</p>`;
+    t.questions.forEach((q, qi) => {
+      const idx = ti * 10 + qi + 1;
+      const ck = isChecked(idx);
+      html += `<label class="q-item ${ck ? "checked" : ""}" data-idx="${idx}">
+        <input type="checkbox" class="q-box" data-idx="${idx}" ${ck ? "checked" : ""}>
+        <span class="q-text"><span class="q-num">${idx}.</span>${q}</span>
+      </label>`;
+    });
+    html += `</div>`;
+  });
+  wrap.innerHTML = html;
+
+  wrap.querySelectorAll(".q-box").forEach(box => {
+    box.addEventListener("change", () => {
+      const idx = Number(box.dataset.idx);
+      setChecked(idx, box.checked);
+      box.closest(".q-item").classList.toggle("checked", box.checked);
+      updateLiveCounts();
+    });
+  });
+}
+
+function updateLiveCounts() {
+  const { total, byType } = getScores();
+  TYPES.forEach((t, ti) => {
+    const p = document.getElementById("pill-" + t.id);
+    if (p) p.textContent = `${byType[ti]} / 10`;
+  });
+  renderFilterChips();
+  document.getElementById("sticky-score").textContent = `${total} / 40점`;
+  const maxVal = Math.max(...byType);
+  if (total === 0) {
+    document.getElementById("sticky-sub").textContent = "해당하는 문항을 눌러 체크해 보세요";
+  } else {
+    const tops = TYPES.filter((_, i) => byType[i] === maxVal).map(t => t.short);
+    document.getElementById("sticky-sub").textContent = `주요 유형: ${tops.join(" · ")} (${maxVal}/10)`;
+  }
+}
+
+function renderResult() {
+  const el = document.getElementById("panel-result");
+  const { total, byType } = getScores();
+  const lvl = getLevel(total);
+  const maxVal = Math.max(...byType);
+  const topTypes = total > 0 ? TYPES.filter((_, i) => byType[i] === maxVal) : [];
+
+  let barsHtml = "";
+  TYPES.forEach((t, ti) => {
+    const s = byType[ti];
+    const pct = s * 10;
+    barsHtml += `<div class="bar-row">
+      <div class="bar-label">
+        <span><span class="dot" style="display:inline-block;margin-right:7px;background:${t.color}"></span>${t.name}</span>
+        <span>${s} / 10점</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${t.color}"></div></div>
+    </div>`;
+  });
+
+  let diagHtml = "";
+  if (total === 0) {
+    diagHtml = `<div class="card">
+      <h2 class="type-title" style="margin-bottom:8px">아직 체크한 문항이 없어요</h2>
+      <p class="level-desc">「테스트 (40)」 탭에서 해당하는 항목을 하나씩 눌러 보시면, 가장 높게 나온 유형과 맞춤 대처법을 바로 정리해 드릴게요.</p>
+      <div class="btn-row"><button type="button" class="btn btn-primary" id="btn-back-test">테스트 시작하기</button></div>
+    </div>`;
+  } else {
+    const titleLabel = topTypes.length === 1
+      ? `가장 두드러진 유형: ${topTypes[0].name}`
+      : `공동으로 높은 유형: ${topTypes.map(t => t.name).join(" · ")}`;
+    diagHtml = `<div class="card">
+      <h2 class="type-title" style="margin-bottom:6px">${titleLabel}</h2>
+      <p class="type-sub" style="margin-bottom:4px">각 ${maxVal} / 10점</p>`;
+    topTypes.forEach(t => {
+      diagHtml += `<div class="info-block">
+        <p class="info-label" style="color:${t.color}">${t.num}. ${t.name} — ${t.tagline}</p>
+        <p class="info-body">${t.summary}</p>
+        <p class="info-body" style="margin-top:8px"><strong>왜 부딪힐까요?</strong> ${t.why}</p>
+      </div>
+      <div class="info-block">
+        <p class="info-label">바로 써 보는 대처 팁</p>
+        <ul class="tip-list">${t.tips.map(x => `<li>${x}</li>`).join("")}</ul>
+        <p class="quote">예시 한 문장: ${t.script}</p>
+      </div>`;
+    });
+    diagHtml += `</div>`;
+  }
+
+  el.innerHTML = `<div class="card">
+    <div class="hero-score">
+      <div><span class="big-num">${total}</span><span class="big-unit">/ 40점</span></div>
+      <span class="level-badge" style="color:${lvl.color}">${lvl.label}</span>
+    </div>
+    <p class="level-desc">${lvl.desc}</p>
+    ${barsHtml}
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" id="btn-show-copy">결과 글 보기</button>
+      <button type="button" class="btn btn-secondary" id="btn-reset-res">초기화</button>
+    </div>
+    <div id="copy-box" class="info-block hidden">
+      <p class="info-label">아래 글을 꾹 눌러 복사하세요</p>
+      <pre id="copy-text" style="margin:0;white-space:pre-wrap;font-family:inherit;font-size:14px;line-height:1.55;user-select:text;-webkit-user-select:text;"></pre>
+    </div>
+    <div id="reset-confirm-res" class="info-block hidden">
+      <p class="info-body">체크한 40문항을 모두 지우고 처음부터 다시 할까요?</p>
+      <div class="btn-row">
+        <button type="button" class="btn btn-secondary" id="btn-reset-cancel-res">취소</button>
+        <button type="button" class="btn btn-danger" id="btn-reset-ok-res">지우기</button>
+      </div>
+    </div>
+  </div>
+  ${diagHtml}
+  <p class="note">※ 의학적·심리적 진단이 아닌, 부모와의 관계를 돌아보기 위한 자기점검표입니다.</p>`;
+
+  const backBtn = document.getElementById("btn-back-test");
+  if (backBtn) backBtn.addEventListener("click", () => switchTab("test"));
+
+  document.getElementById("btn-show-copy").addEventListener("click", () => {
+    const lines = [
+      "[까다로운 부모 테스트 40 결과]",
+      `총점: ${total} / 40점 (${lvl.label})`,
+      ...TYPES.map((t, i) => `- ${t.name}: ${byType[i]} / 10점`)
+    ];
+    if (topTypes.length) {
+      lines.push("", `주요 유형: ${topTypes.map(t => t.name).join(" · ")}`);
+      topTypes.forEach(t => lines.push(`예시 말하기: ${t.script}`));
+    }
+    const box = document.getElementById("copy-box");
+    const pre = document.getElementById("copy-text");
+    pre.textContent = lines.join("\n");
+    box.classList.remove("hidden");
+    showToast("아래 글을 꾹 눌러 복사해 보세요!");
+  });
+
+  const rr = document.getElementById("btn-reset-res");
+  const rc = document.getElementById("reset-confirm-res");
+  rr.addEventListener("click", () => rc.classList.remove("hidden"));
+  document.getElementById("btn-reset-cancel-res").addEventListener("click", () => rc.classList.add("hidden"));
+  document.getElementById("btn-reset-ok-res").addEventListener("click", () => {
+    clearAllChecks();
+    rc.classList.add("hidden");
+    showToast("모두 초기화했어요.");
+  });
+}
+
+function fallbackCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); showToast("결과를 복사했어요!"); }
+  catch (e) { showToast("복사가 막혀 있어요. 직접 선택해 주세요."); }
+  document.body.removeChild(ta);
+}
+
+function renderTypes() {
+  const el = document.getElementById("panel-types");
+  let html = `<div class="type-grid">`;
+  TYPES.forEach(t => {
+    html += `<div class="card">
+      <div class="card-head">
+        <h2 class="type-title"><span class="dot" style="background:${t.color}"></span>${t.num}. ${t.name}</h2>
+        <span class="count-pill">${(t.num - 1) * 10 + 1}~${t.num * 10}번</span>
+      </div>
+      <p class="type-sub">${t.tagline}</p>
+      <p class="info-body">${t.summary}</p>
+      <div class="info-block">
+        <p class="info-label">왜 부딪힐까요?</p>
+        <p class="info-body">${t.why}</p>
+      </div>
+      <div class="info-block">
+        <p class="info-label">대처 팁 & 한 문장</p>
+        <ul class="tip-list">${t.tips.map(x => `<li>${x}</li>`).join("")}</ul>
+        <p class="quote">${t.script}</p>
+      </div>
+    </div>`;
+  });
+  html += `</div><p class="note">※ 두 가지 이상 유형이 함께 높게 나오는 경우도 흔합니다. 내게 가장 자주 걸리는 한 가지만 먼저 연습해 보세요.</p>`;
+  el.innerHTML = html;
+}
+
+function clearAllChecks() {
+  for (let i = 1; i <= 40; i++) setChecked(i, false);
+  renderQuestions();
+  updateLiveCounts();
+  renderResult();
+}
+
+function switchTab(tab) {
+  activeTab = tab;
+  sessionStorage.setItem("pt40_tab", tab);
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  document.getElementById("panel-test").classList.toggle("hidden", tab !== "test");
+  document.getElementById("panel-result").classList.toggle("hidden", tab !== "result");
+  document.getElementById("panel-types").classList.toggle("hidden", tab !== "types");
+  document.getElementById("sticky-bar").classList.toggle("hidden", tab !== "test");
+  if (tab === "result") renderResult();
+  if (tab === "types") renderTypes();
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+});
+document.getElementById("sticky-cta").addEventListener("click", () => switchTab("result"));
+document.getElementById("btn-go-result").addEventListener("click", () => switchTab("result"));
+
+const topResetBtn = document.getElementById("btn-reset-top");
+const topResetConfirm = document.getElementById("reset-confirm-top");
+topResetBtn.addEventListener("click", () => topResetConfirm.classList.remove("hidden"));
+document.getElementById("btn-reset-cancel-top").addEventListener("click", () => topResetConfirm.classList.add("hidden"));
+document.getElementById("btn-reset-ok-top").addEventListener("click", () => {
+  clearAllChecks();
+  topResetConfirm.classList.add("hidden");
+  showToast("모두 초기화했어요.");
+});
+
+// Music toggle
+const bgm = document.getElementById("bgm");
+const musicBtn = document.getElementById("btn-music");
+const musicStatus = document.getElementById("music-status");
+if (bgm && musicBtn) {
+  musicBtn.addEventListener("click", () => {
+    if (bgm.paused) {
+      bgm.volume = 0.65;
+      const p = bgm.play();
+      if (p && p.then) {
+        p.then(() => {
+          musicBtn.classList.add("playing");
+          musicBtn.setAttribute("aria-pressed", "true");
+          musicBtn.textContent = "❚❚ 클래식 음악 끄기";
+          musicStatus.textContent = "재생 중 · 조용히 반복돼요";
+        }).catch(() => {
+          showToast("한 번 더 눌러 음악을 켜 주세요.");
+        });
+      } else {
+        musicBtn.classList.add("playing");
+        musicBtn.textContent = "❚❚ 클래식 음악 끄기";
+      }
+    } else {
+      bgm.pause();
+      musicBtn.classList.remove("playing");
+      musicBtn.setAttribute("aria-pressed", "false");
+      musicBtn.textContent = "♪ 클래식 음악 켜기";
+      musicStatus.textContent = "일시정지됨";
+    }
+  });
+}
+
+// Init
+renderFilterChips();
+renderQuestions();
+updateLiveCounts();
+renderTypes();
+switchTab(activeTab);
+</script>
+</body>
+</html>
