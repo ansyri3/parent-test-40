@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>까다로운 부모 테스트 42</title>
-<meta name="description" content="6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)마다 7문항씩 총 42문항으로 살펴보는 부모 관계 점검표와 대처법 (잔잔한 클래식 음악 포함)">
+<title>까다로운 부모 테스트 40</title>
+<meta name="description" content="6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)으로 살펴보는 부모 관계 40문항 점검표와 대처법 (잔잔한 클래식 음악 포함)">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="까다로운 부모 테스트 42">
-<meta property="og:title" content="까다로운 부모 테스트 42">
-<meta property="og:description" content="6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)마다 7문항씩 총 42문항으로 살펴보는 부모 관계 점검표와 대처법 (잔잔한 클래식 음악 포함)">
+<meta property="og:site_name" content="까다로운 부모 테스트 40">
+<meta property="og:title" content="까다로운 부모 테스트 40">
+<meta property="og:description" content="6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)으로 살펴보는 부모 관계 40문항 점검표와 대처법 (잔잔한 클래식 음악 포함)">
 <meta property="og:url" content="https://ansyri3.github.io/parent-test-40/">
 <meta property="og:image" content="https://ansyri3.github.io/parent-test-40/cover.png">
 <meta property="og:image:secure_url" content="https://ansyri3.github.io/parent-test-40/cover.png">
@@ -18,8 +18,8 @@
 <meta property="og:image:height" content="756">
 <meta property="og:image:alt" content="햇살 드는 창가에서 따뜻한 차를 나누는 모녀 수채화 일러스트">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="까다로운 부모 테스트 42">
-<meta name="twitter:description" content="6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)마다 7문항씩 총 42문항으로 살펴보는 부모 관계 점검표와 대처법 (잔잔한 클래식 음악 포함)">
+<meta name="twitter:title" content="까다로운 부모 테스트 40">
+<meta name="twitter:description" content="6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)으로 살펴보는 부모 관계 40문항 점검표와 대처법 (잔잔한 클래식 음악 포함)">
 <meta name="twitter:image" content="https://ansyri3.github.io/parent-test-40/cover.png">
 <link rel="canonical" href="https://ansyri3.github.io/parent-test-40/">
 <style>
@@ -560,8 +560,8 @@
     <div class="hero-cover">
       <img src="cover.png" alt="햇살 드는 거실에서 어머니와 딸이 마주 앉아 차를 나누는 따뜻한 수채화">
       <div class="hero-body">
-        <h1>까다로운 부모 테스트 42</h1>
-        <p class="subtitle">6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)마다 똑같이 7문항씩, 총 42문항으로 살펴보는 관계 점검표예요. 해당하는 문항을 누르면 유형과 대처법이 바로 정리돼요.</p>
+        <h1>까다로운 부모 테스트 40</h1>
+        <p class="subtitle">6가지 행동 유형(의존·외골수·자기중심·통제·자기파괴·두려움)으로 살펴보는 관계 점검표예요. 해당하는 문항을 누르면 유형과 대처법이 바로 정리돼요.</p>
         <div class="hero-actions">
           <button class="music-btn" id="musicBtn" type="button" onclick="toggleMusic()">
             <span id="musicIcon">♪</span>
@@ -575,7 +575,7 @@
   </header>
 
   <nav class="tabs" role="tablist">
-    <button class="tab-btn active" id="tab-test" onclick="switchTab('test')">테스트 (42)</button>
+    <button class="tab-btn active" id="tab-test" onclick="switchTab('test')">테스트 (40)</button>
     <button class="tab-btn" id="tab-result" onclick="switchTab('result')">내 결과</button>
     <button class="tab-btn" id="tab-types" onclick="switchTab('types')">6가지 유형</button>
   </nav>
@@ -605,7 +605,7 @@
 <div class="bottom-bar" id="bottomBar">
   <div class="bottom-inner">
     <div class="bottom-meta">
-      <div class="bottom-score" id="bottomScore">0 / 42점</div>
+      <div class="bottom-score" id="bottomScore">0 / 40점</div>
       <div class="bottom-sub" id="bottomSub">해당하는 문항을 눌러 체크해 보세요</div>
     </div>
     <button class="bottom-cta" id="bottomCta" onclick="handleBottomCta()">결과 보기</button>
@@ -679,8 +679,7 @@ const TYPES = [
       { n: 17, text: '본인이 크게 베풀고 배려한다고 믿지만, 실제로는 상대가 원하는 바를 잘 못 읽는다.' },
       { n: 18, text: '자녀의 관심·시간이 다른 형제나 배우자·손주에게 가면 질투하거나 삐진다.' },
       { n: 19, text: '집 안 물건·역할·영역을 강하게 지키며 누구도 건드리지 못하게 한다.' },
-      { n: 20, text: '“나는 특별한 사람”이라는 자부심과 “나는 아무 쓸모없다”는 위축감이 오락가락한다.' },
-      { n: 21, text: '대화하다 보면 상대방 이야기는 금방 끊고 결국 본인 자랑이나 하소연으로 돌아온다.' }
+      { n: 20, text: '“나는 특별한 사람”이라는 자부심과 “나는 아무 쓸모없다”는 위축감이 오락가락한다.' }
     ]
   },
   {
@@ -697,13 +696,13 @@ const TYPES = [
     ],
     script: '“어머님 걱정해 주시는 마음은 감사해요. 다만 집안일과 교육 방식은 저희 부부가 직접 정할게요.”',
     items: [
-      { n: 22, text: '“내가 너를 어떻게 키웠는데” 같은 말로 죄책감을 자극해 부탁을 들어주게 만든다.' },
-      { n: 23, text: '원하는 대로 안 되면 말없이 삐지거나 냉랭하게 대해 집 안 분위기를 무겁게 만든다.' },
-      { n: 24, text: '자녀의 살림·육아·소비·인간관계 등 생활 전반에 사사건건 참견한다.' },
-      { n: 25, text: '작은 의견 차이도 “내 말을 안 듣는다”고 받아들이며 쉽게 화를 낸다.' },
-      { n: 26, text: '과도한 요구를 반복해 오히려 자녀가 지치고 멀어지게 만든다.' },
-      { n: 27, text: '본인의 방식과 다르면 틀린 것이라며 끝내 자녀의 선택을 인정하지 않는다.' },
-      { n: 28, text: '칭찬으로 기분을 띄워 주었다가 요구를 거절하면 태도가 차갑게 바뀐다.' }
+      { n: 21, text: '“내가 너를 어떻게 키웠는데” 같은 말로 죄책감을 자극해 부탁을 들어주게 만든다.' },
+      { n: 22, text: '원하는 대로 안 되면 말없이 삐지거나 냉랭하게 대해 집 안 분위기를 무겁게 만든다.' },
+      { n: 23, text: '자녀의 살림·육아·소비·인간관계 등 생활 전반에 사사건건 참견한다.' },
+      { n: 24, text: '작은 의견 차이도 “내 말을 안 듣는다”고 받아들이며 쉽게 화를 낸다.' },
+      { n: 25, text: '과도한 요구를 반복해 오히려 자녀가 지치고 멀어지게 만든다.' },
+      { n: 26, text: '본인의 방식과 다르면 틀린 것이라며 끝내 자녀의 선택을 인정하지 않는다.' },
+      { n: 27, text: '칭찬으로 기분을 띄워 주었다가 요구를 거절하면 태도가 차갑게 바뀐다.' }
     ]
   },
   {
@@ -720,13 +719,12 @@ const TYPES = [
     ],
     script: '“어머님이 약을 안 드시면 제가 너무 걱정돼서 잠을 못 자요. 이번 진료 때는 선생님과 같이 복약 방법을 다시 의논해 봐요.”',
     items: [
-      { n: 29, text: '의사가 처방한 약이나 식이 제한을 “괜찮다”며 임의로 거르거나 중단한다.' },
-      { n: 30, text: '건강에 해로운 음주·흡연·과도한 약 의존 등 위험한 습관을 고치려 하지 않는다.' },
-      { n: 31, text: '식사를 지나치게 거르거나 반대로 폭식하는 등 불규칙한 식습관을 고집한다.' },
-      { n: 32, text: '충동적 소비·도박·과도한 집착 행동 등으로 생활의 균형이 흔들린 적이 있다.' },
-      { n: 33, text: '주의를 기울이지 않아 반복적으로 다치거나 넘어져도 “재수가 없었다”고만 넘긴다.' },
-      { n: 34, text: '“그냥 빨리 가고 싶다”, “내 몸 따위 어떻게 돼도 상관없다”는 체념 섞인 말을 자주 한다.' },
-      { n: 35, text: '몸이 아픈데도 병원 진료를 끝내 거부하거나 보조기구(지팡이·안경 등) 사용을 고집스레 마다한다.' }
+      { n: 28, text: '의사가 처방한 약이나 식이 제한을 “괜찮다”며 임의로 거르거나 중단한다.' },
+      { n: 29, text: '건강에 해로운 음주·흡연·과도한 약 의존 등 위험한 습관을 고치려 하지 않는다.' },
+      { n: 30, text: '식사를 지나치게 거르거나 반대로 폭식하는 등 불규칙한 식습관을 고집한다.' },
+      { n: 31, text: '충동적 소비·도박·과도한 집착 행동 등으로 생활의 균형이 흔들린 적이 있다.' },
+      { n: 32, text: '주의를 기울이지 않아 반복적으로 다치거나 넘어져도 “재수가 없었다”고만 넘긴다.' },
+      { n: 33, text: '“그냥 빨리 가고 싶다”, “내 몸 따위 어떻게 돼도 상관없다”는 체념 섞인 말을 자주 한다.' }
     ]
   },
   {
@@ -743,18 +741,18 @@ const TYPES = [
     ],
     script: '“요즘 자꾸 마음이 불안하시죠. 걱정되는 증상을 메모해 두었다가 다음 주 진료 때 선생님께 한꺼번에 여쭤보아요.”',
     items: [
-      { n: 36, text: '아직 일어나지도 않은 일까지 미리 걱정하며 하루 종일 불안해한다.' },
-      { n: 37, text: '가슴이 뛰고 숨이 막히는 등 갑작스러운 공황이나 강한 긴장을 자주 겪는다.' },
-      { n: 38, text: '외출·사람 많은 곳·세균·혼자 남는 상황 등을 지나치게 두려워한다.' },
-      { n: 39, text: '밤에 잠들기 어렵거나 자다 깨는 수면 문제로 낮 기력이 크게 떨어진다.' },
-      { n: 40, text: '불안을 달래려 특정 행동이나 미신·징크스에 집착하는 편이다.' },
-      { n: 41, text: '사소한 몸의 이상에도 심각한 병일까 봐 여러 병원을 돌아다니며 확인하려 한다.' },
-      { n: 42, text: '반대로 분명한 질병 신호가 있는데도 두려움 때문에 외면하거나 검사를 피한다.' }
+      { n: 34, text: '아직 일어나지도 않은 일까지 미리 걱정하며 하루 종일 불안해한다.' },
+      { n: 35, text: '가슴이 뛰고 숨이 막히는 등 갑작스러운 공황이나 강한 긴장을 자주 겪는다.' },
+      { n: 36, text: '외출·사람 많은 곳·세균·혼자 남는 상황 등을 지나치게 두려워한다.' },
+      { n: 37, text: '밤에 잠들기 어렵거나 자다 깨는 수면 문제로 낮 기력이 크게 떨어진다.' },
+      { n: 38, text: '불안을 달래려 특정 행동이나 미신·징크스에 집착하는 편이다.' },
+      { n: 39, text: '사소한 몸의 이상에도 심각한 병일까 봐 여러 병원을 돌아다니며 확인하려 한다.' },
+      { n: 40, text: '반대로 분명한 질병 신호가 있는데도 두려움 때문에 외면하거나 검사를 피한다.' }
     ]
   }
 ];
 
-const KEY_PREFIX = 'pt42_v3_q_';
+const KEY_PREFIX = 'pt40_v2_q_';
 let activeFilter = 'all';
 let activeTab = 'test';
 let confirmReset = false;
@@ -789,14 +787,14 @@ function getLevel(total) {
       desc: '전반적으로 큰 갈등은 적은 편이에요. 체크한 문항만 가볍게 살펴두고, 미리 대화 습관을 다듬어 두면 훨씬 편한 관계가 됩니다.'
     };
   }
-  if (total <= 21) {
+  if (total <= 20) {
     return {
       label: '중간 부담 · 관계 조율 필요',
       color: 'var(--amber)',
       desc: '상황에 따라 부딪힘이 꽤 쌓이고 있어요. 점수가 높게 나온 1~2가지 유형의 대처 팁부터 하나씩 적용해 보세요.'
     };
   }
-  if (total <= 32) {
+  if (total <= 30) {
     return {
       label: '상당한 소진 · 경계 설정 필수',
       color: 'var(--danger)',
@@ -817,7 +815,7 @@ function getRatio(count, totalItems) {
 function renderFilters() {
   const { counts, total } = getCounts();
   const el = document.getElementById('filterChips');
-  let html = `<button class="chip ${activeFilter === 'all' ? 'active' : ''}" onclick="setFilter('all')">전체 42 (${total})</button>`;
+  let html = `<button class="chip ${activeFilter === 'all' ? 'active' : ''}" onclick="setFilter('all')">전체 40 (${total})</button>`;
   TYPES.forEach(t => {
     html += `<button class="chip ${activeFilter === t.id ? 'active' : ''}" onclick="setFilter('${t.id}')">${t.short} ${counts[t.id]}/${t.items.length}</button>`;
   });
@@ -871,7 +869,7 @@ function buildSummaryText() {
   const level = getLevel(total);
   const sorted = getSortedTypes(counts);
   const top = sorted.filter(t => counts[t.id] > 0).slice(0, 2);
-  let txt = `[까다로운 부모 테스트 42 — 6가지 유형 결과]\n총점: ${total} / 42점 (${level.label})\n`;
+  let txt = `[까다로운 부모 테스트 40 — 6가지 유형 결과]\n총점: ${total} / 40점 (${level.label})\n`;
   TYPES.forEach(t => {
     txt += `- ${t.name}: ${counts[t.id]} / ${t.items.length}\n`;
   });
@@ -890,7 +888,7 @@ function renderResult() {
   const summaryEl = document.getElementById('resultSummary');
   summaryEl.innerHTML = `
     <div class="score-hero">
-      <div class="score-big">${total} <span>/ 42점</span></div>
+      <div class="score-big">${total} <span>/ 40점</span></div>
       <span class="level-badge" style="color:${level.color}">${level.label}</span>
     </div>
     <p class="level-desc">${level.desc}</p>
@@ -942,7 +940,7 @@ function renderResult() {
     detailEl.innerHTML = `
       <div class="card empty">
         아직 체크된 문항이 없어요.<br>
-        ‘테스트 (42)’ 탭에서 해당하는 항목을 눌러 보세요.
+        ‘테스트 (40)’ 탭에서 해당하는 항목을 눌러 보세요.
       </div>
     `;
     return;
@@ -998,7 +996,7 @@ function renderTypes() {
 
 function renderBottom() {
   const { counts, total } = getCounts();
-  document.getElementById('bottomScore').textContent = `${total} / 42점`;
+  document.getElementById('bottomScore').textContent = `${total} / 40점`;
   const sorted = getSortedTypes(counts);
   const top = sorted[0];
   let sub = '해당하는 문항을 눌러 체크해 보세요';
@@ -1043,7 +1041,7 @@ function cancelReset() {
   renderResult();
 }
 function doReset() {
-  for (let n = 1; n <= 42; n++) {
+  for (let n = 1; n <= 40; n++) {
     localStorage.removeItem(KEY_PREFIX + n);
   }
   confirmReset = false;
